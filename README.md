@@ -1,0 +1,2 @@
+# fastapi
+learning fast api
