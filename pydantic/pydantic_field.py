@@ -2,6 +2,7 @@ from pydantic import BaseModel,EmailStr,AnyUrl,Field,field_validator
 from typing import List,Dict,Optional,Annotated
 
 #field validator is used for performing data validation in a single field
+#mode is by default after
 
 class Patient(BaseModel):
 
